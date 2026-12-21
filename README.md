@@ -32,4 +32,4 @@ Later files import functions from earlier ones, so go in order.
 
 ## Results
 
-Fill this in as you go: your machine, the model, and your numbers.
+
